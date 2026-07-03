@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品列表</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="iframe-body">
+    <h2 class="page-title">商品列表</h2>
+
+    <!-- 添加商品按钮 -->
+    <a href="add.html" class="btn-add">+ 添加商品</a>
+
+    <!-- 搜索表单（静态演示） -->
+    <form class="search-bar" action="list.html" method="get">
+        <label>分类：</label>
+        <select name="catId">
+            <option value="">全部</option>
+            <option value="1">电子产品</option>
+            <option value="2">服装鞋帽</option>
+            <option value="3">食品饮料</option>
+            <option value="4">家居用品</option>
+        </select>
+
+        <label>商品名：</label>
+        <input type="text" name="name" placeholder="关键词">
+
+        <label>价格区间：</label>
+        <input type="number" name="minPrice" placeholder="最低" style="width:90px;">
+        <span>-</span>
+        <input type="number" name="maxPrice" placeholder="最高" style="width:90px;">
+
+        <button type="submit" class="btn-search">搜索</button>
+        <a href="list.html" class="btn-reset" style="text-decoration:none;">重置</a>
+    </form>
+
+    <!-- 商品数据表格（静态演示数据） -->
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>图片</th>
+                <th>商品名称</th>
+                <th>价格</th>
+                <th>分类</th>
+                <th>发布日期</th>
+                <th>描述</th>
+                <th>操作</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><img src="../img/p1.jpg" alt="商品图片" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22><rect fill=%22%23ddd%22 width=%22120%22 height=%22120%22/><text x=%2230%22 y=%2265%22 fill=%22%23999%22>暂无图片</text></svg>'"></td>
+                <td>iPhone 15 Pro Max</td>
+                <td>¥9999.00</td>
+                <td>电子产品</td>
+                <td>2025-01-15</td>
+                <td>全新旗舰手机，钛金属设计</td>
+                <td>
+                    <a class="btn-action btn-edit" href="edit.html">编辑</a>
+                    <a class="btn-action btn-delete" href="#" onclick="alert('演示模式：删除功能不可用');return false;">删除</a>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="../img/p2.jpg" alt="商品图片" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22><rect fill=%22%23ddd%22 width=%22120%22 height=%22120%22/><text x=%2230%22 y=%2265%22 fill=%22%23999%22>暂无图片</text></svg>'"></td>
+                <td>MacBook Pro 16寸</td>
+                <td>¥19999.00</td>
+                <td>电子产品</td>
+                <td>2025-02-20</td>
+                <td>M3 Pro芯片，专业创作本</td>
+                <td>
+                    <a class="btn-action btn-edit" href="edit.html">编辑</a>
+                    <a class="btn-action btn-delete" href="#" onclick="alert('演示模式：删除功能不可用');return false;">删除</a>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="../img/p3.jpg" alt="商品图片" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22><rect fill=%22%23ddd%22 width=%22120%22 height=%22120%22/><text x=%2230%22 y=%2265%22 fill=%22%23999%22>暂无图片</text></svg>'"></td>
+                <td>AirPods Pro 2</td>
+                <td>¥1899.00</td>
+                <td>电子产品</td>
+                <td>2025-03-10</td>
+                <td>主动降噪，空间音频</td>
+                <td>
+                    <a class="btn-action btn-edit" href="edit.html">编辑</a>
+                    <a class="btn-action btn-delete" href="#" onclick="alert('演示模式：删除功能不可用');return false;">删除</a>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="../img/p4.jpg" alt="商品图片" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22><rect fill=%22%23ddd%22 width=%22120%22 height=%22120%22/><text x=%2230%22 y=%2265%22 fill=%22%23999%22>暂无图片</text></svg>'"></td>
+                <td>索尼 WH-1000XM5</td>
+                <td>¥2499.00</td>
+                <td>电子产品</td>
+                <td>2025-01-28</td>
+                <td>头戴式无线降噪耳机</td>
+                <td>
+                    <a class="btn-action btn-edit" href="edit.html">编辑</a>
+                    <a class="btn-action btn-delete" href="#" onclick="alert('演示模式：删除功能不可用');return false;">删除</a>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="../img/p5.jpg" alt="商品图片" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22><rect fill=%22%23ddd%22 width=%22120%22 height=%22120%22/><text x=%2230%22 y=%2265%22 fill=%22%23999%22>暂无图片</text></svg>'"></td>
+                <td>iPad Air M2</td>
+                <td>¥4799.00</td>
+                <td>电子产品</td>
+                <td>2025-04-05</td>
+                <td>全面屏设计，M2芯片</td>
+                <td>
+                    <a class="btn-action btn-edit" href="edit.html">编辑</a>
+                    <a class="btn-action btn-delete" href="#" onclick="alert('演示模式：删除功能不可用');return false;">删除</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 分页栏（静态演示） -->
+    <div class="pagination">
+        <div class="pagination-info">
+            第 1 / 3 页，共 15 条记录
+        </div>
+        <div class="pagination-buttons">
+            <button type="button" disabled>首页</button>
+            <button type="button" disabled>上一页</button>
+            <button type="button" class="current">1</button>
+            <button type="button">2</button>
+            <button type="button">3</button>
+            <button type="button">下一页</button>
+            <button type="button">尾页</button>
+        </div>
+    </div>
+</body>
+</html>
